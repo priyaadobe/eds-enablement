@@ -1,0 +1,35 @@
+.eds-enablement-block {
+  padding: clamp(16px, 4vw, 40px);
+  border-radius: 12px;
+  background-color: var(--light-color);
+}
+
+.eds-enablement-block > div > div > :first-child {
+  margin-top: 0;
+}
+
+.eds-enablement-block > div > div > :last-child {
+  margin-bottom: 0;
+}
+
+.eds-enablement-block > div + div {
+  margin-top: 24px;
+}
+
+.eds-enablement-block .eds-enablement-paired {
+  display: grid;
+  gap: 24px;
+}
+
+.eds-enablement-block img {
+  display: block;
+  height: auto;
+  border-radius: 8px;
+}
+
+@media (width >= 900px) {
+  .eds-enablement-block .eds-enablement-paired {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+  }
+}
